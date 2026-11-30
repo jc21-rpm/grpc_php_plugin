@@ -4,7 +4,7 @@
 %global __strip /bin/true
 
 Name:           grpc_php_plugin
-Version:        1.85.4
+Version:        1.86.0
 Release:        1%{?dist}
 Summary:        A PHP plugin for the C based gRPC protoc command
 License:        Apache-2.0
@@ -49,6 +49,9 @@ rm -rf %{buildroot}
 /usr/bin/%{name}
 
 %changelog
+* Tue Dec 1 2026 Jamie Curnow <jc@jc21.com> - 1.86.0-1
+- v1.86.0
+
 * Mon Nov 23 2026 Jamie Curnow <jc@jc21.com> - 1.85.4-1
 - v1.85.4
 
